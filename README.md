@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vikas" alt="vikas" /></a> </p>
 
-- 🔭 I’m currently working on **Weather App**
+- 🔭 I’m currently working on **E-commerce website**
 
-- 🌱 I’m currently learning **Python,Node.js ,react ,java**
+- 🌱 My skills are HTML , CSS, JAVASCRIPT , REACT.JS , REACT.NATIVE. JAVA SPRINGBOTT MYSQL
 
 - 📫 How to reach me **vikaschoudhary1762003@gmail.com**
 
